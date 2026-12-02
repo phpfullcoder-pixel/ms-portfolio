@@ -1,0 +1,20 @@
+{
+  "name": "my-portpolio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "capture": "node capture-projects.js",
+    "capture-three": "node capture-three.js",
+    "test": "node test-site.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "sharp": "^0.35.6"
+  }
+}
